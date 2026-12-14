@@ -1,5 +1,7 @@
 c_compiler:
-- vs2019
+- vs
+c_compiler_version:
+- '2022'
 c_stdlib:
 - vs
 channel_sources:
@@ -13,7 +15,7 @@ pin_run_as_build:
 python:
 - 3.12.* *_cpython
 python_min:
-- '3.9'
+- '3.11'
 rust_compiler:
 - rust
 target_platform:
